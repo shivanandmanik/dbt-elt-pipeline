@@ -1,0 +1,10 @@
+version: 2
+
+seeds:
+  - name: countries
+    config:
+      quote_columns: false
+      column_types:
+        id: integer
+        name: varchar(50)
+        continent: varchar(50)
